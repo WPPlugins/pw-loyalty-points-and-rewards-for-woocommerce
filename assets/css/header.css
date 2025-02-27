@@ -1,0 +1,53 @@
+#pwlpar-header {
+    display: flex;
+    border-radius: 6px;
+    padding: 21px;
+    background-color: var( --pwlpar-primary-color );
+    color: var( --pwlpar-secondary-color );
+    line-height: 1;
+    margin-bottom: 21px;
+}
+
+#pwlpar-header-logo-container {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#pwlpar-header-logo {
+    margin: 0 auto;
+    width: 100px;
+}
+
+#pwlpar-header-text-container {
+    flex-grow: 1;
+    text-align: right;
+    font-weight: bold;
+}
+
+#pwlpar-header-text-title {
+    font-size: 48px;
+}
+
+#pwlpar-header-text-subtitle {
+    font-size: 16px;
+}
+
+#pwlpar-header-points-history-button {
+    margin-top: 21px;
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var( --pwlpar-secondary-color );
+    color: var( --pwlpar-primary-color );
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#pwlpar-header-points-history-button:hover {
+    color: var( --pwlpar-primary-color );
+    text-decoration: none;
+    cursor: pointer;
+    opacity: 0.9;
+}

@@ -1,0 +1,37 @@
+.pwlpar-reward {
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    padding: 21px;
+    line-height: 1;
+    margin-bottom: 21px;
+    border: 1px solid var( --pwlpar-primary-color );
+    background-color: var( --pwlpar-background-color );
+    color: var( --pwlpar-text-color );
+}
+
+.pwlpar-reward-details {
+    display: flex;
+    margin-bottom: 14px;
+}
+
+.pwlpar-reward-image {
+    margin-right: 21px;
+    width: 50px;
+}
+
+.pwlpar-reward-name {
+    flex-grow: 1;
+    margin-bottom: 1em;
+}
+
+.pwlpar-reward-title {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.pwlpar-reward-description {
+    font-size: 16px;
+    margin-top: 8px;
+    min-height: 1em;
+}

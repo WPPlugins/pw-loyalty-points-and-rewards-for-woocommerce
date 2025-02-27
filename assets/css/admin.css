@@ -1,0 +1,721 @@
+.pwlpara-button-danger {
+    color: #AF3135 !important;
+}
+
+.pwlpara-section-header-item {
+    padding: 6px 25px;
+    margin-right: 50px;
+    text-align: center;
+    vertical-align: top;
+    color: #999999;
+    text-decoration: none;
+    flex-grow: 1;
+    flex-basis: 0;
+    white-space: nowrap;
+    border-bottom: solid;
+    border-color: transparent;
+}
+
+.pwlpara-section-header-item:active, .pwlpara-section-header-item:focus, .pwlpara-section-header-item:focus-visible {
+    outline: none;
+    color: #0073aa;
+    box-shadow: initial;
+}
+
+.pwlpara-section-header-item-selected {
+    opacity: 1.0;
+    border-color: #0073aa;
+    color: #0073aa;
+}
+
+.pwlpara-section-header-item-icon {
+    width: auto;
+    height: 34px;
+}
+
+.pwlpara-section-header-item-title {
+    margin-top: 3px;
+    font-size: 90%;
+}
+
+.pwlpara-heading {
+    font-size: 200%;
+    font-weight: 600;
+    margin-bottom: 1.0em;
+}
+
+.pwlpara-table {
+    border-collapse: collapse;
+    margin-right: 24px;
+}
+
+.pwlpara-table td, .pwlpara-table th {
+    border: 1px solid #ddd;
+    padding: 8px;
+    vertical-align: top;
+}
+
+.pwlpara-table tr:nth-child(even){background-color: #FFFEE0;}
+.pwlpara-table tr:nth-child(odd){background-color: #FFFFFF;}
+
+.pwlpara-table th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #4CAF50;
+    color: white;
+}
+
+.pwlpara-table th > .woocommerce-help-tip {
+    color: white;
+}
+
+.pwlpara-section-actions {
+    margin: 1.0em 0;
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+}
+
+.pwlpara-member-edit-read-only-fields-container {
+    display: flex;
+    gap: 42px;
+}
+
+.pwlpara-member-edit-fields-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pwlpara-offer-edit-coupon-types {
+    display: flex;
+    gap: 8px;
+    flex-direction: row;
+    margin-top: 8px;
+}
+
+.pwlpara-offer-edit-coupon-type {
+    width: 200px;
+    background-color: #FFF;
+    border-color: #8c8f94;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    padding: 16px;
+    padding-top: 8px;
+}
+
+.pwlpara-offer-edit-coupon-type:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.pwlpara-offer-edit-coupon-type-active {
+    color: #FFFFFF;
+    background-color: #339933;
+}
+
+.pwlpara-offer-edit-coupon-type-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.pwlpara-offer-edit-coupon-type-text {
+    margin-top: 8px;
+}
+
+#pwlpara-offer-edit-custom-image-url-container {
+    margin-top: 6px;
+}
+
+.pwlpara-bordered-container {
+    min-width: 600px;
+    display: inline-block;
+    border-color: #0087B4;
+    border-width: 14px;
+    border-style: solid;
+    border-radius: 28px;
+    background-color: #FFFFFF;
+    padding: 32px;
+}
+
+#pwlpara-activation-error {
+    color: red;
+    font-weight: bold;
+    font-size: 125%;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.pwlpara-header {
+    line-height: initial;
+    margin-bottom: 32px;
+}
+
+.pwlpara-header-alert {
+    display: inline-block;
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 32px;
+    color: #000;
+    font-size: 14px;
+}
+
+.pwlpara-header-alert-title {
+    color: #FF0000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.pwlpara-title-container {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.pwlpara-title {
+    margin-top: 10px;
+    margin-bottom: 3px;
+    font-weight: bold;
+    font-size: 200%;
+}
+
+.pwlpara-credits {
+    opacity: 0.75;
+}
+
+.pwlpara-version {
+    font-size: 80%;
+    opacity: 0.25;
+}
+
+#pwlpara-section-dashboard {
+    line-height: initial;
+}
+
+.pwlpara-link {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.pwlpara-link:hover {
+    color: #0073aa;
+}
+
+.pwlpara-footer {
+    display: block;
+    margin-top: 100px;
+    color: #CCCCCC;
+    background-color: #23292D;
+    padding: 12px;
+    line-height: 1.4;
+    margin-right: 20px;
+}
+
+.pwlpara-footer-site-logo {
+    display: inline-block;
+    text-align: center;
+    vertical-align: top;
+}
+
+.pwlpara-footer-link, .pwlpara-footer-link:visited {
+    color: #2271b1;
+}
+
+.pwlpara-footer-link:hover, .pwlpara-footer-link:active {
+    color: #135e96;
+}
+
+.pwlpara-footer-site-title, .pwlpara-footer-site-title:active, .pwlpara-footer-site-title:visited {
+    font-family: 'Roboto', Helvetica, Arial, sans-serif;
+    color: #65686a !important;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.pwlpara-rating {
+    display: inline-block;
+    margin-left: 24px;
+    line-height: 1.8;
+}
+
+.pwlpara-container {
+    display: flex;
+    margin-left: 16px;
+}
+
+#pwlpara-member-edit-transactions .pwlpara-table, #pwlpara-member-edit-rewards .pwlpara-table {
+    width: 900px;
+}
+
+#pwlpara-dashboard-transactions-container {
+    display: none;
+}
+
+.pwlpara-section {
+    display: none;
+    min-height: 300px;
+    margin-top: 32px;
+    margin-left: 16px;
+}
+
+.pwlpara-help-header {
+    font-weight: 600;
+    font-size: 2.5em;
+}
+
+.pwlpara-help-topic {
+    margin: 12px;
+    margin-bottom: 24px;
+}
+
+.pwlpara-help-question {
+    font-weight: 600;
+    font-size: 1.2em;
+    text-decoration: none;
+}
+
+.pwlpara-help-answer {
+    display: none;
+    margin: 8px 0;
+}
+
+#pwlpara-dashboard-top-offers-title {
+    margin-bottom: 8px;
+}
+
+.pwlpara-dashboard-top-offer {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    border-radius: 6px;
+    padding: 12px;
+    line-height: 1;
+    margin-bottom: 21px;
+    border: 1px solid var( --pwlpar-primary-color );
+    background-color: var( --pwlpar-background-color );
+    width: 600px;
+    cursor: pointer;
+}
+
+.pwlpara-dashboard-top-offer:hover {
+    opacity: 0.75;
+}
+
+.pwlpara-dashboard-top-offer-image {
+    width: 50px;
+}
+
+
+.pwlpara-dashboard-top-offer-title {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.pwlpara-dashboard-top-offer-claimed {
+    margin-left: auto;
+    text-align: center;
+}
+
+.pwlpara-dashboard-top-offer-claimed-count {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#pwlpara-dashboard-summary-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.pwlpara-summary-item {
+    padding-right: 64px;
+}
+
+.pwlpara-summary-item-header {
+    font-weight: 600;
+    font-size: 350%;
+}
+
+.pwlpara-code {
+    background-color: #FFFFFF;
+    display: inline-block;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #000000;
+    padding: 12px;
+}
+
+.pwlpara-field-section {
+    margin: 21px 0;
+}
+
+.pwlpara-fieldset {
+    margin: 0.5em 0;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.pwlpara-form-field {
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+
+.pwlpara-fieldset-title {
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.woocommerce-help-tip {
+    margin-top: -6px;
+}
+
+.pwlpara-reward-number {
+    width: 7em;
+}
+
+#pwlpara-section-loyalty form fieldset {
+    margin-bottom: 3em;
+}
+
+#pwlpara-settings-container {
+    display: flex;
+}
+
+#pwlpara-settings-fields-container {
+    min-width: 320px;
+}
+
+#pwlpara-section-settings .wp-color-result {
+    width: 75px;
+    border: 0 !important;
+}
+
+#pwlpara-section-settings .wp-color-result-text {
+    display: none !important;
+}
+
+#pwlpara-section-settings .select2 {
+    min-width: 300px;
+}
+
+#pwlpara-settings-preview, #pwlpara-offer-edit-preview {
+    width: 550px;
+    min-width: 375px;
+    margin: 0 24px;
+}
+
+.ui-sortable-helper {
+    display: table;
+}
+
+.pwlpara-offer-table-description {
+    white-space: wrap;
+    max-width: 300px;
+    white-space: pre;
+    white-space: pre-line;
+}
+
+.pwlpara-offer-edit-textarea {
+    min-width: 500px;
+}
+
+#pwlpara-offer-edit-form-buttons-container {
+    margin-top: 14px;
+}
+
+#pwlpara-settings-categories-list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+    gap: 8px;
+    max-width: 500px;
+}
+
+.pwlpara-settings-category {
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #000000;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.pwlpara-settings-category-title {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.pwlpara-settings-category-buttons {
+    flex-grow: 1;
+    text-align: right;
+}
+
+.pwlpar-sort-handle {
+    cursor: move;
+    width: 17px;
+    text-align: center;
+    vertical-align: text-top;
+}
+
+.pwlpar-sort-handle::before {
+    content: "\f333";
+    font-family: Dashicons;
+    text-align: center;
+    line-height: 1;
+    color: #999;
+    display: block;
+    width: 17px;
+    height: 100%;
+    margin: 4px 0 0 0;
+}
+
+#pwlpara-welcome {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #000000;
+    padding: 0;
+    width: 768px;
+    min-height: 700px;
+}
+
+#pwlpara-welcome-header-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 36px;
+    background-color: var( --pwlpar-primary-color );
+    color: var( --pwlpar-background-color );
+}
+
+#pwlpara-welcome-contents {
+    padding: 36px;
+}
+
+#pwlpara-welcome-footer-container {
+    padding: 24px 36px;
+    padding-top: 0;
+    margin-top: auto;
+}
+
+#pwlpara-welcome-heading-logo {
+    margin: 0 auto;
+    width: 100px;
+}
+
+#pwlpara-welcome-form-buttons-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.pwlpara-welcome-instructions {
+    margin: 24px 0;
+}
+
+#pwlpara-welcome-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-left: auto;
+}
+
+#pwlpara-welcome-skip {
+    opacity: 0.8;
+}
+
+#pwlpara-welcome-skip:hover {
+    opacity: 1;
+}
+
+.pwlpara-welcome-subheading {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+#pwlpara-welcome-offers-list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+    gap: 8px;
+    max-width: 500px;
+}
+
+.pwlpara-welcome-offer {
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #000000;
+    padding: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: firstbaseline;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.pwlpara-welcome-offer-checkbox {
+    margin-top: 2px !important;
+}
+
+.pwlpara-welcome-offer-title {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.pwlpara-stepper-wrapper {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.pwlpara-stepper-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+
+    @media (max-width: 768px) {
+        font-size: 12px;
+    }
+}
+
+.pwlpara-stepper-item::before {
+    position: absolute;
+    content: "";
+    border-bottom: 2px solid #ccc;
+    width: 100%;
+    top: 20px;
+    left: -50%;
+    z-index: 2;
+}
+
+.pwlpara-stepper-item::after {
+    position: absolute;
+    content: "";
+    border-bottom: 2px solid #ccc;
+    width: 100%;
+    top: 20px;
+    left: 50%;
+    z-index: 2;
+}
+
+.pwlpara-stepper-item .pwlpara-step-counter {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ccc;
+    margin-bottom: 6px;
+}
+
+.pwlpara-stepper-item.active {
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+.pwlpara-stepper-item.completed .pwlpara-step-counter {
+    background-color: #4bb543;
+}
+
+.pwlpara-stepper-item.completed::after {
+    position: absolute;
+    content: "";
+    border-bottom: 2px solid #4bb543;
+    width: 100%;
+    top: 20px;
+    left: 50%;
+    z-index: 3;
+}
+
+.pwlpara-stepper-item:first-child::before {
+    content: none;
+}
+
+.pwlpara-stepper-item:last-child::after {
+    content: none;
+}
+
+.pwlpara-opening-text {
+    margin-bottom: 24px;
+}
+
+.pwlpara-pro-feature {
+    position: relative;
+}
+
+.pwlpara-pro-notice {
+    position: absolute;
+    background-color: #EEF5FC;
+    border-color: #3973CA;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    padding: 32px;
+    color: #000000;
+    display: inline-block;
+    z-index: 10;
+    box-shadow: 4.0px 8.0px 8.0px hsl(0deg 0% 0% / 0.38);
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.pwlpara-pro-feature > :not(.pwlpara-pro-notice) {
+    pointer-events: none;
+    -webkit-filter: blur(1px);
+    -moz-filter: blur(1px);
+    -o-filter: blur(1px);
+    -ms-filter: blur(1px);
+    filter: blur(1px);
+  -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Old versions of Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome, Edge, Opera and Firefox */
+}
+
+.pwlpara-pro-banner {
+    width: 386px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.pwlpara-pro-banner-link:focus, .pwlpara-pro-banner-link:active {
+    box-shadow: initial;
+}
+
+/*
+ Make sure these are always the last entry
+ in the .css file so it doesn't get overruled by
+ a later rule.
+*/
+.pwlpar-hidden {
+    display: none;
+}
+.pwlpar-pull-right {
+    float: right;
+}
+.pwlpar-pull-left {
+    float: left;
+}

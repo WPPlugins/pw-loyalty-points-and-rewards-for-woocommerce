@@ -1,0 +1,47 @@
+.pwlpar-offer {
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    padding: 21px;
+    line-height: 1;
+    margin-bottom: 21px;
+    border: 1px solid var( --pwlpar-primary-color );
+    background-color: var( --pwlpar-background-color );
+    color: var( --pwlpar-text-color );
+}
+
+.pwlpar-offer-details {
+    display: flex;
+    margin-bottom: 14px;
+}
+
+.pwlpar-offer-image {
+    margin-right: 21px;
+    width: 50px;
+}
+
+.pwlpar-offer-info, .pwlpar-offer-confirm-info {
+    flex-grow: 1;
+    margin-bottom: 1em;
+}
+
+.pwlpar-offer-title {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.pwlpar-offer-confirm-info {
+    display: none;
+}
+
+.pwlpar-offer-confirm-buttons {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.pwlpar-offer-description {
+    font-size: 14px;
+    margin-top: 8px;
+    min-height: 1em;
+}
