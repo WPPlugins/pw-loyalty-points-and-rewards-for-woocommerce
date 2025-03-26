@@ -1,3 +1,6 @@
+= 1.5 =
+* Compatibility with WordPress 6.8 and WooCommerce 9.8.
+
 = 1.4 =
 * Confirmed compatibility with WooCommerce 9.7
 
