@@ -128,8 +128,7 @@ function pwlpar_free_label() {
 }
 
 function pwlpar_coupon_prefix() {
-    $coupon_prefix = apply_filters( 'pwlpar_coupon_prefix', 'reward-' );
-    return apply_filters( 'pwlpar_coupon_prefix', $coupon_prefix );
+    return apply_filters( 'pwlpar_coupon_prefix', 'reward-' );
 }
 
 function pwlpar_default_logos() {

@@ -60,9 +60,9 @@ function pwlpar_get_rewards( $args = array() ) {
     $where .= pwlpar_get_sql_where( 'r.status', $args['status__in'] );
     $where .= pwlpar_get_sql_where( 'r.status', $args['status__not_in'], true );
 
-    $limit = 0;
+    $limit_sql = '';
     if ( $args['limit'] > 0 ) {
-        $limit = absint( $args['limit'] );
+        $limit_sql = 'LIMIT ' . absint( $args['limit'] );
     }
 
     //
@@ -84,11 +84,10 @@ function pwlpar_get_rewards( $args = array() ) {
                 $where
             ORDER BY
                 r.create_date_gmt DESC
-            LIMIT %d
+            $limit_sql
         ",
             $pwlpardb->reward,
-            $pwlpardb->offer,
-            $limit
+            $pwlpardb->offer
         ),
         ARRAY_A
     );

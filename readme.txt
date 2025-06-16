@@ -5,7 +5,7 @@ Tags: woocommerce, loyalty, rewards, points
 Requires at least: 6.2
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.5
+Stable tag: 1.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,9 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 
 == Changelog ==
 
+= 1.6 =
+* Fixed potential error with reward-X does not exist. Removed redundant filter call on coupon prefix function. Confirmed compatibility with WooCommerce 9.9
+
 = 1.5 =
 * Compatibility with WordPress 6.8 and WooCommerce 9.8.
 
@@ -85,7 +88,7 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 
 == Upgrade Notice ==
 
-= 1.5 =
-* Compatibility with WordPress 6.8 and WooCommerce 9.8.
+= 1.6 =
+* Fixed potential error with reward-X does not exist. Removed redundant filter call on coupon prefix function. Confirmed compatibility with WooCommerce 9.9
 
 
