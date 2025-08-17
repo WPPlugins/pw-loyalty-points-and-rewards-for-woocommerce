@@ -1,3 +1,6 @@
+= 1.7 =
+* Compatibility with WooCommerce 10.1.
+
 = 1.6 =
 * Fixed potential error with reward-X does not exist. Removed redundant filter call on coupon prefix function. Confirmed compatibility with WooCommerce 9.9
 
