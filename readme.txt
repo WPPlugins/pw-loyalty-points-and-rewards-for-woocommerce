@@ -5,7 +5,7 @@ Tags: woocommerce, loyalty, rewards, points
 Requires at least: 6.2
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.9
+Stable tag: 1.10
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,9 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 
 == Changelog ==
 
+= 1.10 =
+* Compatibility with WooCommerce 10.6.
+
 = 1.9 =
 * Confirmed compatibility with WordPress 6.9 and WooCommerce 10.4.
 
@@ -89,15 +92,12 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 = 1.1 =
 * Changed hook for loading translations file to avoid warning in WordPress 6.7.
 
-= 1.0 =
-* Initial version.
-
 = Previous versions =
 * See changelog.txt
 
 == Upgrade Notice ==
 
-= 1.9 =
-* Confirmed compatibility with WordPress 6.9 and WooCommerce 10.4.
+= 1.10 =
+* Compatibility with WooCommerce 10.6.
 
 
