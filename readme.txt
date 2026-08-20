@@ -3,9 +3,9 @@ Contributors: pimwick
 Donate link: https://paypal.me/pimwick
 Tags: woocommerce, loyalty, rewards, points
 Requires at least: 6.2
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.11
+Stable tag: 1.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,9 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 
 == Changelog ==
 
+= 1.12 =
+* Confirmed compatibility with WordPress 7.1.
+
 = 1.11 =
 * Confirmed compatibility with WordPress 7.0.
 
@@ -89,15 +92,12 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 = 1.3 =
 * Changes to comply with the WordPress.org repository guidelines.
 
-= 1.2 =
-* Changes to comply with the WordPress.org repository guidelines.
-
 = Previous versions =
 * See changelog.txt
 
 == Upgrade Notice ==
 
-= 1.11 =
-* Confirmed compatibility with WordPress 7.0.
+= 1.12 =
+* Confirmed compatibility with WordPress 7.1.
 
 
