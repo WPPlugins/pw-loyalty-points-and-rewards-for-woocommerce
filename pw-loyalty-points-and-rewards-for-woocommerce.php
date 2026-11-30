@@ -4,7 +4,7 @@
  * Plugin Name: PW Loyalty Points and Rewards for WooCommerce
  * Plugin URI: https://www.pimwick.com/pw-loyalty-points-and-rewards-for-woocommerce/
  * Description: Provide your customers with points that can be redeemed for instant rewards.
- * Version: 1.13
+ * Version: 1.14
  * Author: Pimwick, LLC
  * Author URI: https://www.pimwick.com
  * Text Domain: pw-loyalty-points-and-rewards-for-woocommerce
@@ -55,7 +55,7 @@ add_action( 'plugins_loaded', function() {
         return;
     }
 
-    define( 'PWLPAR_VERSION', '1.13' );
+    define( 'PWLPAR_VERSION', '1.14' );
 
     function pwlpar_define( $constant_name, $default_value ) {
         defined( $constant_name ) or define( $constant_name, $default_value );
