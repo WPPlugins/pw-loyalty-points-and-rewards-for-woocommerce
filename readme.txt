@@ -5,7 +5,7 @@ Tags: woocommerce, loyalty, rewards, points
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.14
+Stable tag: 1.15
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,9 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 
 == Changelog ==
 
+= 1.15 =
+* Security fix: reward coupons can now only be used by the customer who owns the reward (thanks to realf4izan.cv for reporting it). Fixed a fatal error on PHP 8 when a guest or non-member places an order.
+
 = 1.14 =
 * Confirmed compatibility with WordPress 7.2.
 
@@ -89,15 +92,12 @@ Yes, you can use many currency switchers with this plugin. However, we recommend
 = 1.6 =
 * Fixed potential error with reward-X does not exist. Removed redundant filter call on coupon prefix function. Confirmed compatibility with WooCommerce 9.9
 
-= 1.5 =
-* Compatibility with WordPress 6.8 and WooCommerce 9.8.
-
 = Previous versions =
 * See changelog.txt
 
 == Upgrade Notice ==
 
-= 1.14 =
-* Confirmed compatibility with WordPress 7.2.
+= 1.15 =
+* Security fix: reward coupons can now only be used by the customer who owns the reward (thanks to realf4izan.cv for reporting it). Fixed a fatal error on PHP 8 when a guest or non-member places an order.
 
 

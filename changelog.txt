@@ -1,3 +1,6 @@
+= 1.15 =
+* Security fix: reward coupons can now only be used by the customer who owns the reward (thanks to realf4izan.cv for reporting it). Fixed a fatal error on PHP 8 when a guest or non-member places an order.
+
 = 1.14 =
 * Confirmed compatibility with WordPress 7.2.
 

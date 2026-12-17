@@ -194,6 +194,25 @@ class PWLPAR_Reward {
         return apply_filters( 'pwlpar_reward_is_redeemable', $redeemable, $this );
     }
 
+    /**
+     * A reward coupon can be applied by the logged in member who owns the reward. Users with the
+     * plugin's admin privilege can also apply it from wp-admin (for example when editing an order).
+     */
+    public function can_current_user_apply() {
+        $can_apply = false;
+
+        $current_user_id = get_current_user_id();
+        if ( !empty( $current_user_id ) ) {
+            if ( absint( $this->get_user_id( 'edit' ) ) === $current_user_id ) {
+                $can_apply = true;
+            } else if ( is_admin() && current_user_can( PWLPAR_REQUIRES_PRIVILEGE ) ) {
+                $can_apply = true;
+            }
+        }
+
+        return apply_filters( 'pwlpar_reward_can_current_user_apply', $can_apply, $this );
+    }
+
     public function shop_coupon_data() {
         $data = false;
 
@@ -219,12 +238,24 @@ class PWLPAR_Reward {
                     'exclude_sale_items'            => $offer->get_exclude_sale_items( 'edit' ),
                     'minimum_amount'                => '',
                     'maximum_amount'                => '',
-                    'customer_email'                => array( wp_get_current_user()->user_email ),
+                    'customer_email'                => $this->get_owner_email_restriction(),
                 );
             }
         }
 
         return apply_filters( 'pwlpar_reward_shop_coupon_data', $data, $this );
+    }
+
+    /**
+     * Restrict the coupon to the email address of the member who owns the reward.
+     */
+    private function get_owner_email_restriction() {
+        $owner = get_userdata( absint( $this->get_user_id( 'edit' ) ) );
+        if ( $owner && !empty( $owner->user_email ) ) {
+            return array( $owner->user_email );
+        }
+
+        return array();
     }
 
     public function save() {

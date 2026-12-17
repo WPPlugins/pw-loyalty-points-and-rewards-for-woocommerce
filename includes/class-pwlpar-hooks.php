@@ -71,6 +71,11 @@ final class PWLPAR_Hooks {
 
         $reward = pwlpar_get_reward_by_coupon_code( $coupon_code );
         if ( $reward ) {
+            // Only the member who owns the reward may use it as a coupon.
+            if ( ! $reward->can_current_user_apply() ) {
+                return $data;
+            }
+
             return $reward->shop_coupon_data();
         }
 

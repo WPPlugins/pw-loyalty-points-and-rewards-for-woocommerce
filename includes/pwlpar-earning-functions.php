@@ -101,18 +101,18 @@ function pwlpar_add_earned_order_points( $order, $points, $note = false ) {
     }
 
     if ( !is_a( $order, 'WC_Order' ) ) {
-        pwlpar_log( 'pwlpar_add_earned_order_points: Invalid Order [$order: ' . implode( ', ', $order ) . ']' );
+        pwlpar_log( 'pwlpar_add_earned_order_points: Invalid Order [$order: ' . wc_print_r( $order, true ) . ']' );
         return false;
     }
 
     $user_id = $order->get_user_id( 'edit' );
     if ( empty( $user_id ) ) {
-        pwlpar_log( 'pwlpar_add_earned_order_points: Invalid User ID [$user_id: ' . implode( ', ', $user_id ) . ']' );
+        pwlpar_log( 'pwlpar_add_earned_order_points: Invalid User ID [$user_id: ' . wc_print_r( $user_id, true ) . ']' );
         return false;
     }
 
     if ( ! pwlpar_user_is_rewards_member( $user_id ) ) {
-        pwlpar_log( 'pwlpar_add_earned_order_points: User is not a Rewards Member [$user_id: ' . implode( ', ', $user_id ) . ']' );
+        pwlpar_log( 'pwlpar_add_earned_order_points: User is not a Rewards Member [$user_id: ' . absint( $user_id ) . ']' );
         return false;
     }
 
